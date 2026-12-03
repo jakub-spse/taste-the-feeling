@@ -41,7 +41,5 @@ This project has been tested on the following browsers:
 <li>Coca Cola logo and branding used for demonstration purposes only.</li>
 <li>Inspired by various online tutorials and examples of 3D CSS transformations.</li>
 <h1>Author</h1>
-Umesh Joshi (Ralph)
-
-You can replace (Ralph) with your actual name. Also, make sure to update the styles.css file and index.html file paths if they are different in your project.
+Jakub
 
